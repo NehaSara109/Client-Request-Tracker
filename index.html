@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en"
+<head>
+    <meta charset="UTF-8"
+    <tittle><Client Request Tracker</tittle>
+        <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <div class="container">
+    <h2>Client Request Tracker</h2>
+    <div class="form">
+        <input type="text" id="tittle" placeholder="Request tittle">
+        <select id="priority">
+            <option value="Low">Low</option>
+            <option value="Medium">Medium</option>
+            <option value="High">High</option>
+        </select>
+        <button onclick="addRequest()">Add Request</button>
+        </div>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tittle</th>
+                    <th>Priority</th>
+                    <th>Status</th>
+                    </tr>
+                    </thead>
+                </tbody id="requestTable"></tbody>
+                </table>
+                </div>
+                <script src ="script.js"></script>
+
+</body>
+</html>
